@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.salt.com/salt-ui-schema.json",
+  "framework": "solid",
+  "tailwind": {
+    "version": "4",
+    "css": "src/index.css",
+    "baseColor": "alpha"
+  },
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils",
+    "lib": "@/lib",
+    "ui": "@/components/ui"
+  },
+  "registry": "https://scm.salt.id/api/v4/projects/1783/repository/files/packages%2Fsolid%2Fpublic%2Fr%2Fsolid%2F1.4.0%2F{name}.json/raw?ref=development",
+  "registries": {
+    "solid-icons": {
+      "path": "https://scm.salt.id/api/v4/projects/1783/repository/files/packages%2Fsolid-icons%2Fpublic%2Fr%2Fsolid%2F1.0.0%2F{name}.json/raw?ref=development",
+      "atomicDesign": true,
+      "headers": {
+  
+      }
+    }
+  },
+  "headers": {
+
+  },
+  "typescript": true
+}

@@ -1,0 +1,39 @@
+{
+  "build": {
+    "timestamp": "2025-12-11T08:46:03.075Z",
+    "version": "1.0.0",
+    "framework": "solid",
+    "options": {
+      "output": "./public/r",
+      "cwd": "/Users/budisantoso/Documents/Salt/Assesments/multi-registry/ui-legacy",
+      "legacy": false,
+      "validate": false,
+      "dryRun": false,
+      "verbose": false
+    }
+  },
+  "registry": {
+    "name": "ui-legacy",
+    "version": "1.0.0",
+    "framework": "solid",
+    "atomicDesign": false,
+    "componentCount": 2,
+    "categories": {
+      "ui": 2
+    }
+  },
+  "components": [
+    {
+      "name": "calendar",
+      "type": "registry:ui",
+      "category": "ui",
+      "fileCount": 1
+    },
+    {
+      "name": "hero",
+      "type": "registry:ui",
+      "category": "ui",
+      "fileCount": 1
+    }
+  ]
+}

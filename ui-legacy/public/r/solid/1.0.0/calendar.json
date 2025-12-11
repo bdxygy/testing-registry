@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.salt.com/schemas/registry-item.schema.json",
+  "name": "calendar",
+  "type": "registry:ui",
+  "files": [
+    {
+      "path": "src/components/ui/calendar.tsx",
+      "type": "registry:ui",
+      "content": "import { type ParentComponent, type JSX } from 'solid-js'\nimport { splitProps } from 'solid-js'\n\nexport interface CalendarProps {\n  children?: JSX.Element\n  class?: string\n}\n\nexport const Calendar: ParentComponent<CalendarProps> = (props) => {\n  const [local, others] = splitProps(props, ['children', 'class'])\n\n  return (\n    <div class={local.class} {...others}>\n      {local.children}\n    </div>\n  )\n}\n\nexport default Calendar\n",
+      "size": 430,
+      "hash": "9bb579894636bf3f3b9416eb05f46356bbe851ed2d02e75e53b19bb574871cb7"
+    }
+  ],
+  "description": "Component calendar"
+}

@@ -1,0 +1,47 @@
+{
+  "build": {
+    "timestamp": "2025-12-11T08:44:21.032Z",
+    "version": "1.0.0",
+    "framework": "solid",
+    "options": {
+      "output": "./public/r",
+      "cwd": "/Users/budisantoso/Documents/Salt/Assesments/multi-registry/ui-atomic",
+      "legacy": false,
+      "validate": false,
+      "dryRun": false,
+      "verbose": false
+    }
+  },
+  "registry": {
+    "name": "ui-atomic",
+    "version": "1.0.0",
+    "framework": "solid",
+    "atomicDesign": true,
+    "componentCount": 3,
+    "categories": {
+      "icons": 1,
+      "atoms": 1,
+      "organisms": 1
+    }
+  },
+  "components": [
+    {
+      "name": "edit-icon",
+      "type": "registry:icon",
+      "category": "icons",
+      "fileCount": 1
+    },
+    {
+      "name": "button",
+      "type": "registry:atoms",
+      "category": "atoms",
+      "fileCount": 1
+    },
+    {
+      "name": "header",
+      "type": "registry:organisms",
+      "category": "organisms",
+      "fileCount": 1
+    }
+  ]
+}

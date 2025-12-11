@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.salt.com/schemas/registry-item.schema.json",
+  "name": "hero",
+  "type": "registry:ui",
+  "files": [
+    {
+      "path": "src/components/ui/hero.tsx",
+      "type": "registry:ui",
+      "content": "import { type ParentComponent, type JSX } from 'solid-js'\nimport { splitProps } from 'solid-js'\n\nexport interface HeroProps {\n  children?: JSX.Element\n  class?: string\n}\n\nexport const Hero: ParentComponent<HeroProps> = (props) => {\n  const [local, others] = splitProps(props, ['children', 'class'])\n\n  return (\n    <div class={local.class} {...others}>\n      {local.children}\n    </div>\n  )\n}\n\nexport default Hero\n",
+      "size": 414,
+      "hash": "b5ae7123456f1535e8e45d29257f3bf7def57f81e0b27e9bcfb8a9eaf5a3740f"
+    }
+  ],
+  "description": "Component hero"
+}

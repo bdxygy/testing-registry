@@ -1,0 +1,16 @@
+{
+  "$schema": "https://ui.salt.com/schemas/registry-item.schema.json",
+  "name": "button",
+  "type": "registry:atoms",
+  "files": [
+    {
+      "path": "src/components/atoms/button.tsx",
+      "type": "registry:atoms",
+      "content": "import { type ParentComponent, type JSX } from 'solid-js'\nimport { splitProps } from 'solid-js'\n\nexport interface ButtonProps {\n  children?: JSX.Element\n  class?: string\n}\n\nexport const Button: ParentComponent<ButtonProps> = (props) => {\n  const [local, others] = splitProps(props, ['children', 'class'])\n\n  return (\n    <div class={local.class} {...others}>\n      {local.children}\n    </div>\n  )\n}\n\nexport default Button\n",
+      "size": 422,
+      "hash": "c8dc10cb1656026b3864249fbf9aed77edc2811be1e8b85cf0e185b59fa47782"
+    }
+  ],
+  "category": "atoms",
+  "description": "Component button"
+}

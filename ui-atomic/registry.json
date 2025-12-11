@@ -1,0 +1,54 @@
+{
+  "$schema": "https://ui.salt.com/salt-ui-schema.json",
+  "name": "ui-atomic",
+  "homepage": "",
+  "framework": "solid",
+  "atomicDesign": true,
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2025-12-11T08:42:56.572Z",
+    "updated": "2025-12-11T08:44:05.427Z",
+    "tags": []
+  },
+  "items": [
+    {
+      "$schema": "https://ui.salt.com/schemas/registry-item.schema.json",
+      "name": "edit-icon",
+      "type": "registry:icon",
+      "files": [
+        {
+          "path": "src/components/icons/edit-icon.tsx",
+          "type": "registry:icon"
+        }
+      ],
+      "category": "icons",
+      "description": "Component edit-icon"
+    },
+    {
+      "$schema": "https://ui.salt.com/schemas/registry-item.schema.json",
+      "name": "button",
+      "type": "registry:atoms",
+      "files": [
+        {
+          "path": "src/components/atoms/button.tsx",
+          "type": "registry:atoms"
+        }
+      ],
+      "category": "atoms",
+      "description": "Component button"
+    },
+    {
+      "$schema": "https://ui.salt.com/schemas/registry-item.schema.json",
+      "name": "header",
+      "type": "registry:organisms",
+      "files": [
+        {
+          "path": "src/components/organisms/header.tsx",
+          "type": "registry:organisms"
+        }
+      ],
+      "category": "organisms",
+      "description": "Component header"
+    }
+  ]
+}

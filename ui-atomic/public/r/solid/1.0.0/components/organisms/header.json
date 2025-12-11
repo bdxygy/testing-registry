@@ -1,0 +1,16 @@
+{
+  "$schema": "https://ui.salt.com/schemas/registry-item.schema.json",
+  "name": "header",
+  "type": "registry:organisms",
+  "files": [
+    {
+      "path": "src/components/organisms/header.tsx",
+      "type": "registry:organisms",
+      "content": "import { type ParentComponent, type JSX } from 'solid-js'\nimport { splitProps } from 'solid-js'\n\nexport interface HeaderProps {\n  children?: JSX.Element\n  class?: string\n}\n\nexport const Header: ParentComponent<HeaderProps> = (props) => {\n  const [local, others] = splitProps(props, ['children', 'class'])\n\n  return (\n    <div class={local.class} {...others}>\n      {local.children}\n    </div>\n  )\n}\n\nexport default Header\n",
+      "size": 422,
+      "hash": "0e4ed3c3833396122c1cc657dbebf3fc4c1c6a2140f27d2c03da6f5dd83fe3cc"
+    }
+  ],
+  "category": "organisms",
+  "description": "Component header"
+}

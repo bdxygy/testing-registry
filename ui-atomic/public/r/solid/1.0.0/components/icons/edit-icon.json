@@ -1,0 +1,16 @@
+{
+  "$schema": "https://ui.salt.com/schemas/registry-item.schema.json",
+  "name": "edit-icon",
+  "type": "registry:icon",
+  "files": [
+    {
+      "path": "src/components/icons/edit-icon.tsx",
+      "type": "registry:icon",
+      "content": "import { type ParentComponent, type JSX } from 'solid-js'\nimport { splitProps } from 'solid-js'\n\nexport interface EditIconProps {\n  children?: JSX.Element\n  class?: string\n}\n\nexport const EditIcon: ParentComponent<EditIconProps> = (props) => {\n  const [local, others] = splitProps(props, ['children', 'class'])\n\n  return (\n    <div class={local.class} {...others}>\n      {local.children}\n    </div>\n  )\n}\n\nexport default EditIcon\n",
+      "size": 430,
+      "hash": "33d6aa10b01b1b87f6d75db7cd21cc8248f7bcb00a1bad842c95f9c87bff768a"
+    }
+  ],
+  "category": "icons",
+  "description": "Component edit-icon"
+}
